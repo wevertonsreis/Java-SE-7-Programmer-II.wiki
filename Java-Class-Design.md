@@ -1,7 +1,13 @@
-### Use access modifiers: private, protected, and public
-### Override methods
-### Overload constructors and methods
-### Use the instanceof operator and casting
-### Use virtual method invocation
-### Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.
-### Use package and import statements
+### 1. Use access modifiers: private, protected, and public
+
+### 2. Override methods
+
+### 3. Overload constructors and methods
+
+### 4. Use the instanceof operator and casting
+
+### 5. Use virtual method invocation
+
+### 6. Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.
+
+### 7. Use package and import statements
