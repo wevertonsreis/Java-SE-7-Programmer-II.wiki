@@ -1,4 +1,4 @@
-Java Class Design 
+### Java Class Design 
 * Use access modifiers: private, protected, and public
 * Override methods 
 * Overload constructors and methods 
