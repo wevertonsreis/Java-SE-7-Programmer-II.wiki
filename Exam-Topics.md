@@ -1,4 +1,4 @@
-### Java Class Design [teste](www.google.com)### 
+### [Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
 * Use access modifiers: private, protected, and public
 * Override methods 
 * Overload constructors and methods 
