@@ -1,5 +1,17 @@
 ### 1. Use access modifiers: private, protected, and public
 
+O código abaixo é valido, lembrando que o modificador de acesso <code>private</code> leva em consideração a classe e não o objeto.
+```
+class A {
+  private int i;
+  
+  public void modifyOther(A a1) {
+	  a1.i = 20;
+  }
+}
+```
+
+
 ### 2. Override methods
 
 Um método override a exceção pode ser igual, filha, RuntimeException ou nenhuma.
