@@ -38,6 +38,23 @@ class ParallelTask extends TaskBase {    
 
 ```
 
+Nesse cenario para realizar o override corretamente os dois métodos devem ser atendidos.</br>
+Para isso devemos ou deixar sem lançar exceção ou lançar uma exceção não verificada.
+```
+interface I1{
+	void m1() throws IOException;
+}
+
+interface I2{
+	void m1() throws SQLException;
+}
+
+public class Teste3 implements I1, I2 {
+	@Override
+	public void m1() throws RuntimeException {}
+}
+```
+
 
 
 ### 3. Overload constructors and methods
