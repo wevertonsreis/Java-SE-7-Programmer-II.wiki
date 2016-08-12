@@ -2,7 +2,7 @@
 
 ### 2. Override methods
 
-Um método override a exceção pode ser igual, filha, RuntimeExcption ou nenhuma.
+Um método override a exceção pode ser igual, filha, RuntimeException ou nenhuma.
 
 ### 3. Overload constructors and methods
 
