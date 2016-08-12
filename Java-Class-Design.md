@@ -21,6 +21,25 @@ public class Teste2 implements I1, I2 {
 }
 ```
 
+Não pode lançar uma exceção verificada.
+Ele pode lançar qualquer exceção não verificada.
+Ele pode não lançar nada.
+```
+class TaskBase {
+	int getStatusCode(Object obj) throws NullPointerException {
+		if(obj != null ) return 1;
+		else return 0;
+	} 
+} 
+
+class ParallelTask extends TaskBase {    
+	//override getStatusCode method.
+}
+
+```
+
+
+
 ### 3. Overload constructors and methods
 
 ### 4. Use the instanceof operator and casting
