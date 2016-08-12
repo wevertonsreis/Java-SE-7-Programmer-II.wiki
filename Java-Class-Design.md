@@ -89,6 +89,25 @@ public class OverridingSaloon extends Saloon{
 
 ### 4. Use the instanceof operator and casting
 
+Exemplo:
+```
+interface I{}
+class A implements I{}
+class B extends A {}
+class C extends B{}
+
+A a = new A();
+B b = new B(); 
+```
+
+<code>b</code> é um A então o cast é permitido.<br>
+<code>b</code> não implementa I, mas ele herda de A que implementa I
+```
+a = (B)(I)b;
+```
+
+
+
 ### 5. Use virtual method invocation
 
 ### 6. Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.
