@@ -48,10 +48,10 @@ class ParallelTask extends TaskBase {    
 
 ### 6. Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.
 
-Assumindo que o contrato do <code>equals</code> e do <code>hashcode</code> estão sendo cumpridos.
+Assumindo que o contrato do <code>equals</code> e do <code>hashcode</code> estão sendo cumpridos.<br/>
 Podemos dizer que: 
-Dois objetos com hashcode iguais podem ser diferentes;
-Dois objetos com hashcode diferentes, realmente são diferentes;
+* Dois objetos com hashcode iguais podem ser diferentes;
+* Dois objetos com hashcode diferentes, realmente são diferentes;
 
 
 ### 7. Use package and import statements
