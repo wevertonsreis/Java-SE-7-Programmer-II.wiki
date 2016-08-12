@@ -80,5 +80,7 @@ Podemos dizer que:
 * Dois objetos com <code>hashCode</code> iguais podem ser diferentes;
 * Dois objetos com <code>hashCode</code> diferentes, realmente são diferentes;
 
+Se o método <code>equals()</code> retornar verdadeiro o método <code>hashCode()</code> para ambos os objetos deve retornar o mesmo valor. O inverso não é obrigatório.
+
 
 ### 7. Use package and import statements
