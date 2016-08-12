@@ -11,7 +11,6 @@ class A {
 }
 ```
 
-
 ### 2. Override methods
 
 Um método override a exceção pode ser igual, filha, RuntimeException ou nenhuma.
@@ -75,9 +74,16 @@ public class Teste3 implements I1, I2 {
 	public void m1() {}
 }
 ```
+O código abaixo é invalido, lembrando que o modificador de acesso não pode ser menos restritivo ao realizar o override.
+```
+abstract class Saloon {
+   protected int m1(){ return 0; }
+}
 
-
-
+public class OverridingSaloon extends Saloon{
+   int m1(){ return 1; }
+}
+```
 
 ### 3. Overload constructors and methods
 
