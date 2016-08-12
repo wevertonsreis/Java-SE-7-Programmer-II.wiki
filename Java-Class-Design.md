@@ -99,14 +99,16 @@ class C extends B{}
 A a = new A();
 B b = new B(); 
 ```
-
-<code>b</code> é um A então o cast é permitido.<br>
+<code>b</code> é um A então o cast é permitido;<br>
 <code>b</code> não implementa I, mas ele herda de A que implementa I
 ```
-a = (B)(I)b;
+a = (B)(I)b; //VAI COMPILAR E EXECUTAR COM SUCESSO
 ```
-
-
+<code>a</code> implementa I, então cast correto;<br>
+O cast explicito para B é valido, entretando esse a não esta apontando para um objeto do tipo <code>b</code> sendo assim vai dar erro em tempo de execução.
+```
+b = (B)(I) a //VAI COMPILAR MAS VAI DAR ERRO EM TEMPO DE EXECUCAO
+```
 
 ### 5. Use virtual method invocation
 
