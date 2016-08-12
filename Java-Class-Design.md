@@ -48,12 +48,22 @@ interface I1{
 interface I2{
 	void m1() throws SQLException;
 }
-
+```
+Opção 1:
+```
 public class Teste3 implements I1, I2 {
 	@Override
 	public void m1() throws RuntimeException {}
 }
 ```
+Opção 2:
+```
+public class Teste3 implements I1, I2 {
+	@Override
+	public void m1() {}
+}
+```
+
 
 
 
