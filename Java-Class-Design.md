@@ -38,7 +38,7 @@ class ParallelTask extends TaskBase {    
 
 ```
 
-Nesse cenario para realizar o override corretamente os dois métodos devem ser atendidos.</br>
+Nesse cenario para realizar o override corretamente os dois métodos devem ser atendidos.<br>
 Para isso devemos ou deixar sem lançar exceção ou lançar uma exceção não verificada.
 ```
 interface I1{
