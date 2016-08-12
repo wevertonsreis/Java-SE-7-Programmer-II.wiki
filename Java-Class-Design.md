@@ -5,7 +5,7 @@
 Um método override a exceção pode ser igual, filha, RuntimeException ou nenhuma.
 
 Lembre:
-
+```
 interface I1 {
 	void m1() throws java.io.IOException;
 } 
@@ -21,6 +21,8 @@ public class Teste2 implements I1, I2 {
 		
 	}
 }
+```
+
 Nesse cenario a exceção deve ser a filha, para que compile corretamente.
 
 ### 3. Overload constructors and methods
