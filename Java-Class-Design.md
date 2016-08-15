@@ -13,7 +13,11 @@ class A {
 
 ### 2. Override methods
 
-Um método override a exceção pode ser igual, filha, RuntimeException ou nenhuma.
+Em um método override a exceção pode ser:
+* Igual;
+* Filha;
+* RuntimeException;
+* Nenhuma.
 
 Nesse cenario a exceção deve ser a filha, para que compile corretamente.
 ```
