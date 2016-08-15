@@ -19,7 +19,7 @@ Em um método override a exceção pode ser:
 * RuntimeException;
 * Nenhuma.
 
-Nesse cenario a exceção deve ser a filha, para que compile corretamente.
+Nesse cenário uma possível implementação seria utilizar uma exceção filha, para que compile corretamente.
 ```
 interface I1 {
 	void m1() throws java.io.IOException;
