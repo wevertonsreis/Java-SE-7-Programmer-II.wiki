@@ -1,5 +1,7 @@
 ### 1. Use access modifiers: private, protected, and public
 
+Quando o programador não define um construtor, o compilador insere um automaticamente com o mesmo modificador de acesso que a classe possui.
+
 O código abaixo é valido, lembrando que o modificador de acesso <code>private</code> leva em consideração a classe e não o objeto.
 ```
 class A {
