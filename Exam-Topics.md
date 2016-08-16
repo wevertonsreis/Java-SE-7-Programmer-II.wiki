@@ -2,17 +2,17 @@
 [1. Use access modifiers: private, protected, and public]
 (https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design#1-use-access-modifiers-private-protected-and-public)<br>
 [2. Override methods]
-(#)
+(#)<br>
 [3. Overload constructors and methods] 
-(#)
+(#)<br>
 [4. Use the instanceof operator and casting]
-(#)
+(#)<br>
 [5. Use virtual method invocation]
-(#)
+(#)<br>
 [6. Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.] 
-(#)
+(#)<br>
 [7. Use package and import statements]
-(#)
+(#)<br>
 
 Advanced Class Design 
 * Identify when and how to apply abstract classes
