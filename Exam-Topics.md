@@ -1,5 +1,6 @@
 ### [Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
-[1. Use access modifiers: private, protected, and public](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design#1-use-access-modifiers-private-protected-and-public)
+*[1. Use access modifiers: private, protected, and public]
+(https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design#1-use-access-modifiers-private-protected-and-public)
 2. Override methods 
 3. Overload constructors and methods 
 4. Use the instanceof operator and casting
