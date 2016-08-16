@@ -116,6 +116,27 @@ O cast explicito para B é valido, entretando esse a não esta apontando para um
 b = (B)(I) a //VAI COMPILAR MAS VAI DAR ERRO EM TEMPO DE EXECUCAO
 ```
 
+No exemplo abaixo tudo vai retornar <code>true</code>:
+```
+class A {}
+class B extends A {}
+class C extends B {}
+class D extends C {}
+
+public class Teste5 {
+
+	public static void main(String[] args) {
+		D d = new D();
+
+		System.out.println("d instanceof A? " + (d instanceof A));
+		System.out.println("d instanceof B? " + (d instanceof B));
+		System.out.println("d instanceof C? " + (d instanceof C));
+		System.out.println("d instanceof D? " + (d instanceof D));	
+	}
+}
+```
+
+
 ### 5. Use virtual method invocation
 
 ### 6. Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.
