@@ -22,6 +22,7 @@ Em um método override a exceção pode ser:
 * Filha;
 * RuntimeException;
 * Nenhuma.
+
 ***
 
 Nesse cenário uma possível implementação seria utilizar uma exceção filha, para que compile corretamente.
