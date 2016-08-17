@@ -42,6 +42,8 @@ public class Teste2 implements I1, I2 {
 }
 ```
 
+***
+
 Não pode lançar uma exceção verificada.
 Ele pode lançar qualquer exceção não verificada.
 Ele pode não lançar nada.
