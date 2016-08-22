@@ -117,6 +117,24 @@ class Test{
 }
 ```
 
+***
+
+O resultado da execução desse código é: <code>going, gone</code>
+```
+class Teste6 {
+
+   public static void main(String[] args){
+      String s = "going";
+      print(s,  s = "gone");
+   }
+   
+   static void print(String a, String b){
+      System.out.println(a +", "+ b );
+   }
+   
+}
+```
+
 ### 3. Overload constructors and methods
 
 ### 4. Use the instanceof operator and casting
