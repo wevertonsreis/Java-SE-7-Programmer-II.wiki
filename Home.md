@@ -20,14 +20,15 @@ Resumo para certificação Java SE 7 Programmer II.
 
 ### [2 Advanced Class Design](#) 
 [2.1 Identify when and how to apply abstract classes]
-(#)
+(#)<br>
 [2.2 Construct abstract Java classes and subclasses]
-(#)
+(#)<br>
 [2.3 Use the static and final keywords]
-(#)
+(#)<br>
 [2.4 Create top-level and nested classes]
-(#)
+(#)<br>
 [2.5 Use enumerated types]
+(#)<br>
 
 Object-Oriented Design Principles 
 * Write code that declares, implements and/or extends interfaces
