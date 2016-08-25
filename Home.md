@@ -2,7 +2,7 @@ Resumo para certificação Java SE 7 Programmer II.
 
 ## Exam Topics
 
-### [1. Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
+### [1 Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
 [1.1 Use access modifiers: private, protected, and public]
 (https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design#1-use-access-modifiers-private-protected-and-public)<br>
 [1.2 Override methods]
