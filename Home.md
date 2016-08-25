@@ -18,12 +18,16 @@ Resumo para certificação Java SE 7 Programmer II.
 [1.7 Use package and import statements]
 (#)<br>
 
-Advanced Class Design 
-* Identify when and how to apply abstract classes
-* Construct abstract Java classes and subclasses
-* Use the static and final keywords
-* Create top-level and nested classes
-* Use enumerated types
+### [2 Advanced Class Design](#) 
+[2.1 Identify when and how to apply abstract classes]
+(#)
+[2.2 Construct abstract Java classes and subclasses]
+(#)
+[2.3 Use the static and final keywords]
+(#)
+[2.4 Create top-level and nested classes]
+(#)
+[2.5 Use enumerated types]
 
 Object-Oriented Design Principles 
 * Write code that declares, implements and/or extends interfaces
