@@ -2,7 +2,7 @@ Resumo para certificação Java SE 7 Programmer II.
 
 ## Exam Topics
 
-### [1 Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
+### [1 Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/1-Java-Class-Design)
 ### [2 Advanced Class Design](#) 
 
 
