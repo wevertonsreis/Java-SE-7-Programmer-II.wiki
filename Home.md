@@ -2,33 +2,10 @@ Resumo para certificação Java SE 7 Programmer II.
 
 ## Exam Topics
 
-### [1 Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
-[1.1 Use access modifiers: private, protected, and public]
-(https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design#1-use-access-modifiers-private-protected-and-public)<br>
-[1.2 Override methods]
-(#)<br>
-[1.3 Overload constructors and methods] 
-(#)<br>
-[1.4 Use the instanceof operator and casting]
-(#)<br>
-[1.5 Use virtual method invocation]
-(#)<br>
-[1.6 Override the hashCode, equals, and toString methods from the Object class to improve the functionality of your class.] 
-(#)<br>
-[1.7 Use package and import statements]
-(#)<br>
-
+### [1 Java Class Design]
+(https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/Java-Class-Design)
 ### [2 Advanced Class Design](#) 
-[2.1 Identify when and how to apply abstract classes]
-(#)<br>
-[2.2 Construct abstract Java classes and subclasses]
-(#)<br>
-[2.3 Use the static and final keywords]
-(#)<br>
-[2.4 Create top-level and nested classes]
-(#)<br>
-[2.5 Use enumerated types]
-(https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/2.5-Use-enumerated-types)<br>
+
 
 Object-Oriented Design Principles 
 * Write code that declares, implements and/or extends interfaces
