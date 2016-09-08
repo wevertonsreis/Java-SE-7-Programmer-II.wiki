@@ -5,16 +5,7 @@ Resumo para certificação Java SE 7 Programmer II.
 ### [1 Java Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/1-Java-Class-Design)
 ### [2 Advanced Class Design](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/2-Advanced-Class-Design) 
 ### [3 Object-Oriented Design Principles](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/3-Object-Oriented-Design-Principles) 
-
-Generics and Collections
-* Create a generic class
-* Use the diamond for type inference  
-* Analyze the interoperability of collections that use raw types and generic types 
-* Use wrapper classes, autoboxing and unboxing
-* Create and use List, Set and Deque implementations
-* Create and use Map implementations
-* Use java.util.Comparator and java.lang.Comparable
-* Sort and search arrays and lists
+### [4 Generics and Collections](https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/4-Generics-and-Collections)
 
 String Processing 
 * Search, parse and build strings (including Scanner, StringTokenizer, StringBuilder, String and Formatter)
