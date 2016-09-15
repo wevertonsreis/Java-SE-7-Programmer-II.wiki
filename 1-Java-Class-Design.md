@@ -3,7 +3,7 @@
 [1.2 Override methods]
 (#)<br>
 [1.3 Overload constructors and methods] 
-(#)<br>
+(https://github.com/wevertonsreis/Java-SE-7-Programmer-II/wiki/1.3-Overload-constructors-and-methods)<br>
 [1.4 Use the instanceof operator and casting]
 (#)<br>
 [1.5 Use virtual method invocation]
